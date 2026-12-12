@@ -108,20 +108,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tomtom Agentic Access](https://apis.io/agentic-access/tomtom/tomtom-agentic-access/)
+- [TomTom Agentic Access](https://apis.io/agentic-access/tomtom/tomtom-agentic-access/)
 
-#### JSON Schema (11)
+#### JSON Schema (17)
 
 The data models the API reads and writes.
 
+- [BatchResponse](https://apis.io/schemas/tomtom/tomtom-batch-response/)
 - [BatchResponse](https://apis.io/schemas/tomtom/tomtom-batchresponse/)
+- [FlowSegmentResponse](https://apis.io/schemas/tomtom/tomtom-flow-segment-response/)
 - [FlowSegmentResponse](https://apis.io/schemas/tomtom/tomtom-flowsegmentresponse/)
 - [Incident](https://apis.io/schemas/tomtom/tomtom-incident/)
+- [IncidentDetailsResponse](https://apis.io/schemas/tomtom/tomtom-incident-details-response/)
 - [IncidentDetailsResponse](https://apis.io/schemas/tomtom/tomtom-incidentdetailsresponse/)
 - [IncidentProperties](https://apis.io/schemas/tomtom/tomtom-incidentproperties/)
+- [LatLon](https://apis.io/schemas/tomtom/tomtom-lat-lon/)
 - [LatLon](https://apis.io/schemas/tomtom/tomtom-latlon/)
+- [ReachableRangeResponse](https://apis.io/schemas/tomtom/tomtom-reachable-range-response/)
 - [ReachableRangeResponse](https://apis.io/schemas/tomtom/tomtom-reachablerangeresponse/)
 - [TomTom Route](https://apis.io/schemas/tomtom/tomtom-route/)
+- [RouteResponse](https://apis.io/schemas/tomtom/tomtom-route-response/)
 - [RouteLeg](https://apis.io/schemas/tomtom/tomtom-routeleg/)
 - [RouteResponse](https://apis.io/schemas/tomtom/tomtom-routeresponse/)
 - [RouteSummary](https://apis.io/schemas/tomtom/tomtom-routesummary/)
@@ -130,8 +136,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Tomtom Route Structure](https://apis.io/json-structure/tomtom/tomtom-route-structure/)
-- [Tomtom Structure](https://apis.io/json-structure/tomtom/tomtom-structure/)
+- [TomTom Route Structure](https://apis.io/json-structure/tomtom/tomtom-route-structure/)
+- [TomTom Structure](https://apis.io/json-structure/tomtom/tomtom-structure/)
 
 #### JSON-LD (1)
 
@@ -149,8 +155,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Tomtom Calculate Route Example](https://apis.io/examples/tomtom/tomtom-calculate-route-example/)
-- [Tomtom Traffic Incidents Example](https://apis.io/examples/tomtom/tomtom-traffic-incidents-example/)
+- [TomTom Calculate Route Example](https://apis.io/examples/tomtom/tomtom-calculate-route-example/)
+- [TomTom Traffic Incidents Example](https://apis.io/examples/tomtom/tomtom-traffic-incidents-example/)
 
 #### Collections (19)
 
@@ -176,6 +182,26 @@ Postman and Open Collection request collections.
 - [Maps Additional Data Vector API](https://apis.io/collections/tomtom/open-tomtom-vector-api/)
 - [Maps Additional Data WMS / WMTS API](https://apis.io/collections/tomtom/open-tomtom-wms-wmts-api/)
 
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TomTom Additional Data Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-additional-data-api-phrasing-overlay/)
+- [TomTom Batch Routing Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-batch-routing-api-phrasing-overlay/)
+- [TomTom Copyrights Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-copyrights-api-phrasing-overlay/)
+- [TomTom Filters Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-filters-api-phrasing-overlay/)
+- [TomTom Geocoding Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-geocoding-api-phrasing-overlay/)
+- [TomTom Raster Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-raster-api-phrasing-overlay/)
+- [TomTom Reachable Range Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-reachable-range-api-phrasing-overlay/)
+- [TomTom Reverse Geocoding Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-reverse-geocoding-api-phrasing-overlay/)
+- [TomTom Routing Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-routing-api-phrasing-overlay/)
+- [TomTom Search Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-search-api-phrasing-overlay/)
+- [TomTom Traffic Flow Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-traffic-flow-api-phrasing-overlay/)
+- [TomTom Traffic Incidents Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-traffic-incidents-api-phrasing-overlay/)
+- [TomTom Traffic Tiles Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-traffic-tiles-api-phrasing-overlay/)
+- [TomTom Vector Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-vector-api-phrasing-overlay/)
+- [TomTom Wms Wmts Api Phrasing Overlay](https://apis.io/overlays/tomtom/tomtom-wms-wmts-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -187,27 +213,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tomtom Authentication](https://apis.io/security/tomtom/tomtom-authentication/)
-- [Tomtom Domain Security](https://apis.io/security/tomtom/tomtom-domain-security/)
-- [Tomtom Vulnerability Disclosure](https://apis.io/security/tomtom/tomtom-vulnerability-disclosure/)
+- [TomTom Authentication](https://apis.io/security/tomtom/tomtom-authentication/)
+- [TomTom Domain Security](https://apis.io/security/tomtom/tomtom-domain-security/)
+- [TomTom Vulnerability Disclosure](https://apis.io/security/tomtom/tomtom-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tomtom Plans Pricing](https://apis.io/plans/tomtom/tomtom-plans-pricing/)
+- [TomTom Plans Pricing](https://apis.io/plans/tomtom/tomtom-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tomtom Rate Limits](https://apis.io/rate-limits/tomtom/tomtom-rate-limits/)
+- [TomTom Rate Limits](https://apis.io/rate-limits/tomtom/tomtom-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tomtom Finops](https://apis.io/finops/tomtom/tomtom-finops/)
+- [TomTom Finops](https://apis.io/finops/tomtom/tomtom-finops/)
 
 ## Where to find this API
 
@@ -215,25 +241,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tomtom.com/)
 - [Documentation](https://developer.tomtom.com/)
+- [Getting started](https://docs.tomtom.com/navigation/android/getting-started/project-setup)
 - [Pricing](https://developer.tomtom.com/pricing)
+- [Support](https://help.tomtom.com/hc/)
+- [Changelog](https://docs.tomtom.com/search-api/documentation/product-information/release-notes)
 - [Blog](https://developer.tomtom.com/blog)
 - [Terms of service](https://developer.tomtom.com/terms-and-conditions)
+- [Privacy policy](https://www.tomtom.com/privacy/)
 - [GitHub](https://github.com/tomtom-international)
+- [Status](https://status.tomtom.com/csm)
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.3 |
-| Contract quality | 53.3 |
+| Discoverability | 80.0 |
+| Contract quality | 58.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 42.1 |
+| Access clarity | 70.2 |
 
-**Agent readiness 36.1** — agent-ready
+**Agent readiness 40.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -243,7 +274,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -258,6 +289,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
